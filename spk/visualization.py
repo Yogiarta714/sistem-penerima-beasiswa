@@ -86,7 +86,7 @@ def _gambar_variabel(ax, var: FuzzyVariable, crisp: Optional[float] = None) -> N
     ax.set_ylabel("Derajat keanggotaan μ")
     ax.set_xlim(lo, hi)
     ax.set_ylim(-0.02, 1.12)
-    ax.set_title(f"Fungsi keanggotaan – {var.label}")
+    ax.set_title(f"Fungsi keanggotaan - {var.label}")
     ax.legend(loc="upper center", ncol=len(var.sets), frameon=False, bbox_to_anchor=(0.5, -0.22))
 
 
@@ -111,7 +111,7 @@ def plot_output_sets():
     """Fungsi keanggotaan output awal (sebelum implikasi)."""
     fig, ax = plt.subplots(figsize=(8, 4))
     _gambar_variabel(ax, OUTPUT_VARIABLE)
-    ax.set_title("Fungsi keanggotaan output awal – Kelayakan Beasiswa")
+    ax.set_title("Fungsi keanggotaan output awal - Kelayakan Beasiswa")
     fig.tight_layout()
     return fig
 
@@ -248,7 +248,7 @@ def plot_sensitivity(hasil: Mapping[str, pd.DataFrame], var: FuzzyVariable):
     ax.set_xlabel(label_x)
     ax.set_ylabel("Skor kelayakan Z*")
     ax.set_ylim(0, 100)
-    ax.set_title(f"Analisis sensitivitas – pengaruh {var.label} (pita warna = kategori)")
+    ax.set_title(f"Analisis sensitivitas - pengaruh {var.label} (pita warna = kategori)")
     ax.legend(loc="upper center", ncol=3, frameon=False, bbox_to_anchor=(0.5, -0.2), fontsize=8)
     fig.tight_layout()
     return fig

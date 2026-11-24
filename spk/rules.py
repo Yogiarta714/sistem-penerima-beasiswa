@@ -95,7 +95,7 @@ def rules_to_dataframe(rules: Sequence[Rule] = RULES) -> pd.DataFrame:
                 "Penghasilan": ant["penghasilan"],
                 "Tanggungan": ant["tanggungan"],
                 "Prestasi": ant["prestasi"],
-                "Skor Bobot (0–200)": skor_bobot(ant),
+                "Skor Bobot (0-200)": skor_bobot(ant),
                 "Kesimpulan": r.consequent,
             }
         )

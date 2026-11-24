@@ -915,8 +915,7 @@ def halaman_analisis() -> None:
         Kualitas keputusan sangat bergantung pada konsekuen 81 aturan. Pada sistem ini konsekuen ditentukan dari bobot
         (IPK {BOBOT['ipk']}, Penghasilan {BOBOT['penghasilan']}, Prestasi {BOBOT['prestasi']}, Tanggungan {BOBOT['tanggungan']}),
         ambang skor, dan veto akademik IPK Rendah. Mengubah bobot atau ambang akan mengubah hasil banyak mahasiswa tanpa
-        mengubah satu pun fungsi keanggotaan. Veto membuat seluruh aturan ber-IPK Rendah berkonsekuen paling tinggi
-        *{BATAS_KONSEKUEN_IPK_RENDAH}*, sehingga beberapa kasus berbeda menghasilkan skor yang sama persis.
+        mengubah satu pun fungsi keanggotaan. Skor yang sama persis dapat muncul ketika hanya satu himpunan output simetris yang aktif, karena centroid himpunan tersebut tidak bergantung pada tinggi potongan α
 
         ### 4. Subjektivitas penentuan fungsi keanggotaan
         Parameter fungsi keanggotaan, bobot, ambang, dan veto adalah **asumsi perancang**, tidak diturunkan dari data historis

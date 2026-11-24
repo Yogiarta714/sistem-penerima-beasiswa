@@ -148,7 +148,7 @@ INPUT_VARIABLES: Dict[str, FuzzyVariable] = {
     "ipk": FuzzyVariable(
         key="ipk",
         label="IPK",
-        unit="skala 0–4",
+        unit="skala 0-4",
         universe=(0.0, 4.0),
         sets=(
             FuzzySet("Rendah", "trapezoidal", (0.0, 0.0, 1.5, 2.5)),
@@ -163,8 +163,8 @@ INPUT_VARIABLES: Dict[str, FuzzyVariable] = {
             "lompatan kategori."
         ),
         interpretation=(
-            "IPK 2,0 berada di zona peralihan Rendah–Sedang (masing-masing 0,5); IPK 3,0 berada "
-            "di zona peralihan Sedang–Tinggi (masing-masing 0,5)."
+            "IPK 2,0 berada di zona peralihan Rendah-Sedang (masing-masing 0,5); IPK 3,0 berada "
+            "di zona peralihan Sedang-Tinggi (masing-masing 0,5)."
         ),
     ),
     "penghasilan": FuzzyVariable(
@@ -184,8 +184,8 @@ INPUT_VARIABLES: Dict[str, FuzzyVariable] = {
             "rendah mendapat prioritas bantuan lebih besar (diatur pada basis aturan)."
         ),
         interpretation=(
-            "Rp3,5 juta berada di zona peralihan Rendah–Sedang (0,5 : 0,5); Rp7 juta berada di "
-            "zona peralihan Sedang–Tinggi (0,5 : 0,5)."
+            "Rp3,5 juta berada di zona peralihan Rendah-Sedang (0,5 : 0,5); Rp7 juta berada di "
+            "zona peralihan Sedang-Tinggi (0,5 : 0,5)."
         ),
     ),
     "tanggungan": FuzzyVariable(
@@ -199,7 +199,7 @@ INPUT_VARIABLES: Dict[str, FuzzyVariable] = {
             FuzzySet("Banyak", "trapezoidal", (3.0, 5.0, 8.0, 8.0)),
         ),
         rationale=(
-            "0–1 orang dianggap pasti sedikit, 3 orang adalah pusat kategori sedang, dan ≥ 5 "
+            "0-1 orang dianggap pasti sedikit, 3 orang adalah pusat kategori sedang, dan ≥ 5 "
             "orang dianggap pasti banyak. Nilai tanggungan bersifat bilangan bulat pada aplikasi "
             "tetapi mesin tetap menerima nilai desimal."
         ),
@@ -210,7 +210,7 @@ INPUT_VARIABLES: Dict[str, FuzzyVariable] = {
     "prestasi": FuzzyVariable(
         key="prestasi",
         label="Prestasi Mahasiswa",
-        unit="skor 0–100",
+        unit="skor 0-100",
         universe=(0.0, 100.0),
         sets=(
             FuzzySet("Rendah", "trapezoidal", (0.0, 0.0, 20.0, 50.0)),
@@ -231,7 +231,7 @@ INPUT_VARIABLES: Dict[str, FuzzyVariable] = {
 OUTPUT_VARIABLE = FuzzyVariable(
     key="kelayakan",
     label="Kelayakan Beasiswa",
-    unit="skor 0–100",
+    unit="skor 0-100",
     universe=(0.0, 100.0),
     sets=(
         FuzzySet("Tidak Layak", "trapezoidal", (0.0, 0.0, 15.0, 35.0)),
@@ -241,7 +241,7 @@ OUTPUT_VARIABLE = FuzzyVariable(
     ),
     rationale=(
         "Empat himpunan output disusun berurutan dengan puncak di 35, 55, dan 75 (plateau "
-        "Tidak Layak di 0–15 dan Sangat Layak di 75–100). Tumpang tindih selebar 20 poin "
+        "Tidak Layak di 0-15 dan Sangat Layak di 75-100). Tumpang tindih selebar 20 poin "
         "menjamin transisi halus antar kategori. Karena centroid merupakan rata-rata terbobot, "
         "skor akhir hampir tidak pernah tepat 0 atau 100."
     ),
@@ -458,7 +458,7 @@ def defuzzify_centroid(aggregated: np.ndarray) -> Tuple[float, float, float]:
         )
     z_star = pembilang / penyebut
     if not (GRID_MIN - EPS <= z_star <= GRID_MAX + EPS):
-        raise FuzzyInferenceError(f"Hasil centroid di luar rentang 0–100: {z_star}")
+        raise FuzzyInferenceError(f"Hasil centroid di luar rentang 0-100: {z_star}")
     return z_star, pembilang, penyebut
 
 
