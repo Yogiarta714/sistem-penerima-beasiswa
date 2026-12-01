@@ -683,13 +683,9 @@ def rumus_mu(x: float, himpunan) -> str:
 
 
 def halaman_validasi() -> None:
-    st.title("Validasi Perhitungan Manual")
+    st.title("Validasi Perhitungan")
     st.markdown(
         f"""
-        Perhitungan manual ditulis terpisah di `validation.py` dengan **Python murni (tanpa NumPy)**: percabangan
-        `if/else` untuk fungsi keanggotaan, `min()` untuk α, serta *loop* untuk implikasi, agregasi, dan centroid.
-        Program utama memakai operasi vektor NumPy, sehingga selisih yang muncul benar-benar menguji implementasi.
-
         **Toleransi numerik:**
         - μ dan α-predikat: {val.TOL_MU:g} (selisih hanya galat pembulatan floating point).
         - Centroid pada grid yang sama (0,1): {val.TOL_CENTROID_DISKRIT:g}.
@@ -946,7 +942,7 @@ HALAMAN = {
     "Detail Proses Perhitungan": halaman_detail,
     "Dataset Mahasiswa": halaman_dataset,
     "Pengujian Sistem": halaman_pengujian,
-    "Validasi Perhitungan Manual": halaman_validasi,
+    "Validasi Perhitungan": halaman_validasi,
     "Analisis Sensitivitas": halaman_sensitivitas,
     "Analisis dan Keterbatasan": halaman_analisis,
 }
