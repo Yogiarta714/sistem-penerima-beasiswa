@@ -946,7 +946,7 @@ HALAMAN = {
     "Detail Proses Perhitungan": halaman_detail,
     "Dataset Mahasiswa": halaman_dataset,
     "Pengujian Sistem": halaman_pengujian,
-    # "Validasi Perhitungan Manual": halaman_validasi,
+    "Validasi Perhitungan Manual": halaman_validasi,
     "Analisis Sensitivitas": halaman_sensitivitas,
     "Analisis dan Keterbatasan": halaman_analisis,
 }
